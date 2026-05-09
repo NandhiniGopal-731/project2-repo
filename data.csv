@@ -1,0 +1,6 @@
+EmployeeID,Name,SkillLevel,Experience,MachineRequiredSkill,ProductionDemand,WorkSchedule
+1,Ashok,8,5,7,80,Shift A
+2,Priya,6,3,6,60,Shift B
+3,Ravi,9,7,8,90,Shift A
+4,Meena,5,2,5,50,Shift C
+5,Kumar,7,4,6,70,Shift B
